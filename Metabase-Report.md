@@ -1,6 +1,6 @@
 Following is the list of all the reports provided - 
-1. List of lactating mothers with knowledge about breastfeeding practices
-2. Child Immunisation Completed List
+1. [List of lactating mothers with knowledge about breastfeeding practices](https://github.com/OpenCHS/CHETNA-SNEHA/wiki/Metabase-Report#list-of-lactating-mothers-with-knowledge-about-breastfeeding-practices)
+2. [Child Immunisation Completed List](https://github.com/OpenCHS/CHETNA-SNEHA/wiki/Metabase-Report#child-immunisation-completed-list)
 3. Child Immunisation Due List
 4. Line list of children with nutritional status.
 5. List of children and Immunisation Status
