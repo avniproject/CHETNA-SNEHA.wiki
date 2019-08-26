@@ -18,16 +18,33 @@ Following is the list of all the reports provided -
 
 **Purpose of the report:** 
 
+
 **Title of Report in Metabase**: 
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
+|Area||
+|Name of Lactating Mother||
+|Age of Mother||
+|Name of Child||
+|Age of Child||
+|Gender of Child||
+|Place of delivery||
+|Birth Weight||
+|What should be given to the child soon after birth||
+|What did you give to the child at birth||
+|For how long child should be breastfed exclusively||
+|Till what age child has breastfed exclusively||
+|At what age child should be given complementary food||
+|When did you start giving complimentary food to the child||
 
 **Filters:** 
 
 **Logic for data:** 
+
+List of all the lactating mothers with the child/children that are there in the program. The list does not have the information of lactating mothers that are exited or voided from the program. If the information of the mother is not filled in the enrolment form then the column of the mother's name will be empty.
 
 ## Child Immunisation Completed List
 
