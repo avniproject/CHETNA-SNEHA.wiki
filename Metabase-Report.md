@@ -86,16 +86,32 @@ In this, we will have the list of all the vaccinations given to all the children
 
 **Purpose of the report:** 
 
-**Title of Report in Metabase**: 
+This report will be used to get all the children due to the vaccination with the name of vaccination and status of vaccination i.e. Due or Overdue.
+
+**Title of Report in Metabase**:
+
+[Child Immunisation Due List](https://reporting.openchs.org/question/508) 
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
+|Name of Child||
+|Date of Birth||
+|Age||
+|Area||
+|Mother's Name||
+|Gender||
+|Vaccinations||
+|Status||
 
 **Filters:** 
 
+No Filter
+
 **Logic for data:** 
+
+This list is all the due vaccinations will be shown as per the current date (currently in the program) and the status of the vaccine whether it is due/Overdue/Critical.
 
 ## Line list of children with nutritional status.
 
