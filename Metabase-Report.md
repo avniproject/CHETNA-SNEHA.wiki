@@ -12,12 +12,13 @@ Following is the list of all the reports provided -
 
 [6. List of Pregnant Woman](https://github.com/OpenCHS/CHETNA-SNEHA/wiki/Metabase-Report#list-of-pregnant-woman)
 
-[7.Table for Mamta Card available area wise](https://github.com/OpenCHS/CHETNA-SNEHA/wiki/Metabase-Report#table-for-mamta-card-available-area-wise)
+[7. Table for Mamta Card available area wise](https://github.com/OpenCHS/CHETNA-SNEHA/wiki/Metabase-Report#table-for-mamta-card-available-area-wise)
 
 ## List of lactating mothers with knowledge about breastfeeding practices
 
 **Purpose of the report:** 
 
+The report is for looking at the trend of breastfeeding practices followed by mothers in the program.
 
 **Title of Report in Metabase**: 
 
@@ -27,22 +28,24 @@ Following is the list of all the reports provided -
 
 |Column|Description|
 |:--------|-----|
-|Area||
-|Name of Lactating Mother||
-|Age of Mother||
-|Name of Child||
-|Age of Child||
-|Gender of Child||
-|Place of delivery||
-|Birth Weight||
-|What should be given to the child soon after birth||
-|What did you give to the child at birth||
-|For how long child should be breastfed exclusively||
-|Till what age child has breastfed exclusively||
-|At what age child should be given complementary food||
-|When did you start giving complimentary food to the child||
+|Area|Name of the Area of the woman|
+|Name of Lactating Mother|Name of Mother of the child (That will show only if the name of the mother is filled in the enrolment form)|
+|Age of Mother|Age of Mother (That will show only if the name of the mother is filled in the enrolment form)|
+|Name of Child|Name of child|
+|Age of Child|Age of child (in Months)|
+|Gender of Child|Male/Female Child|
+|Place of delivery|Place of delivery from Enrolment/Baseline form|
+|Birth Weight|Birth weight of the child (from Enrolment/Baseline form)|
+|What should be given to the child soon after birth|Answer of this question from Enrolment/Baseline form|
+|What did you give to the child at birth|Answer of this question from Enrolment/Baseline form|
+|For how long child should be breastfed exclusively|Answer of this question from Enrolment/Baseline form|
+|Till what age child has breastfed exclusively|Answer of this question from Enrolment/Baseline form or Monthly Monitoring whatever is latest|
+|At what age child should be given complementary food|Answer of this question from Enrolment/Baseline form|
+|When did you start giving complimentary food to the child|Answer of this question from Enrolment/Baseline form or Monthly Monitoring whatever is latest|
 
 **Filters:** 
+
+No filters.
 
 **Logic for data:** 
 
@@ -52,16 +55,32 @@ List of all the lactating mothers with the child/children that are there in the 
 
 **Purpose of the report:** 
 
+This report is to keep track of what all vaccinations children are getting in the program.
+
 **Title of Report in Metabase**: 
+
+[Child Immunisation Completed List](https://reporting.openchs.org/question/507)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
+|Name of child| Name of all the children currently in the program|
+|Birth Date| Date of birth of that child|
+|Age|Age of child|
+|Gender|Gender of child|
+|Mother's Name|Name of the mother of that child|
+|Area|Area of Intervention from where the child belongs to|
+|Vaccinations|Name of Vaccines that are given to the children|
+|Completion Date|Date on which the vaccine is given to the child|
 
 **Filters:** 
 
+No filter.
+
 **Logic for data:** 
+
+In this, we will have the list of all the vaccinations given to all the children in the program. 
 
 ## Child Immunisation Due List
 
