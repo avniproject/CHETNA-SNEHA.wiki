@@ -96,14 +96,14 @@ This report will be used to get all the children due to the vaccination with the
 
 |Column|Description|
 |:--------|-----|
-|Name of Child||
-|Date of Birth||
-|Age||
-|Area||
-|Mother's Name||
-|Gender||
-|Vaccinations||
-|Status||
+|Name of Child|Child's Name|
+|Date of Birth|Date of Birth of the child|
+|Age|Age of child in Years and Months|
+|Area|Intervention Area from where the child belongs to|
+|Mother's Name|Name of the mother of child|
+|Gender|Gender of Child|
+|Vaccinations|Name of vaccinations Due|
+|Status|Due/Overdue|
 
 **Filters:** 
 
@@ -117,31 +117,71 @@ This list is all the due vaccinations will be shown as per the current date (cur
 
 **Purpose of the report:** 
 
+This report is to keep track of the status of all the children till the age of 2 years in the program 
+
 **Title of Report in Metabase**: 
+
+[Line List of Children with Nutritional Status](https://reporting.openchs.org/question/504)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
+|S. No|Running Number|
+|Date of Visit|Date of visit for child|
+|Name of Visit|Baseline/Monthly Monitoring|
+|Name of Child|Name of the child|
+|Birth Date|Date of birth of child|
+|Age|Age of child|
+|Gender|Gender of Chilf|
+|Mother/Caretaker Name|Name of Mother or Caretaker of child|
+|Village/Area|Intervention from where the child belongs to|
+|Birth Weight|Birth weight of child|
+|Weight|Current weight of the child at the time of visit|
+|WAZ|Weight for Age score of the child|
+|Nutritional Status|Underweight/ Moderately Underweight/Normal|
+|Morbidity|Any Morbidity recoded in Monthly Monitoring visit|
+|Did child attend any SNEHA activities?|Answer to this question from Monthly Monitoring form|
+|If Yes, Which Activity?|Answer to this question from Monthly Monitoring form|
 
 **Filters:** 
 
+Start Date and End Date: The visits will filter between the start and end date.
+Status: Nutritional status of the child
+Area: Intervention Areas
+
 **Logic for data:** 
+
+Fetch all the visits between the start and end date for all the children in the program. Exited and voided children will not be there in the list.
 
 ## List of children and Immunisation Status
 
 **Purpose of the report:** 
 
+The purpose of this report is to make sure that every child in the program is getting the proper and timely immunisation.
+
 **Title of Report in Metabase**: 
+
+[List of children and immunization Status](https://reporting.openchs.org/question/506)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
+|S. No.|Serial number|
+|Area|Name of Intervention Area|
+|Name of Child|Child's Name|
+|Sex|Gender of Child|
+|Date of Birth|Date of Birth of Child|
+|Getting Immunization|YES/NO whether the child is getting immunized from latest Monthly monitoring Visit|
 
 **Filters:** 
 
+No Filters
+
 **Logic for data:** 
+
+
 
 ## List of Pregnant Woman
 
