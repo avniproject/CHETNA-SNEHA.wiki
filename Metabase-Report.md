@@ -21,6 +21,8 @@ Following is the list of all the reports provided -
 
 **Title of Report in Metabase**: 
 
+[List of lactating mothers with knowledge about breastfeeding practices](https://reporting.openchs.org/question/503)
+
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
