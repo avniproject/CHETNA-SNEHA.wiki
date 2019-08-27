@@ -229,13 +229,24 @@ The list shows all the pregnant women currently enrolled in the pregnancy progra
 
 **Purpose of the report:** 
 
+The purpose is to check how many women have Mamta card in the Area for pregnant women.
+
 **Title of Report in Metabase**: 
+
+ [ Table for Mamta card available area wise](https://reporting.openchs.org/question/505)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
+|Name of Area|Intervention Areas|
+|Number of Available Mamta Cards|Count how many pregnancies have Mamta cards|
+|Number of Missing Mamta Cards|Count how many pregnancies do not have Mamta cards|
 
 **Filters:** 
 
+No filters.
+
 **Logic for data:** 
+
+From pregnancy program count how many women have Mamta card with them.
