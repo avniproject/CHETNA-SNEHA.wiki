@@ -181,22 +181,49 @@ No Filters
 
 **Logic for data:** 
 
-
+The list of all the children in the program and their immunisation status based on the question "Is child getting immunisation?" from Monthly monitoring visit.
 
 ## List of Pregnant Woman
 
 **Purpose of the report:** 
 
+This list has all the pregnant women currently enrolled in the pregnancy program and their weight trends during the pregnancy.
+
 **Title of Report in Metabase**: 
+
+[List of pregnant woman](https://reporting.openchs.org/question/502)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
+|Age||
+|Name of Woman||
+|Area||
+|Last Menstrual Period||
+|Estimated Date of Delivery||
+|Number of times got pregnant||
+|Month in which pregnancy was registered||
+|Number of ANC||
+|Number of IFA tablets||
+|Entitlement of Government Services||
+|Weight 1st||
+|Weight 2nd||
+|Weight 3rd||
+|Weight 4th||
+|Weight 5th||
+|Weight 6th||
+|Weight 7th||
+|Weight 8th||
+|Weight 9th||
 
 **Filters:** 
 
+No Filters.
+
 **Logic for data:** 
+
+The list shows all the pregnant women currently enrolled in the pregnancy program. 
 
 ## Table for Mamta Card available area wise
 
