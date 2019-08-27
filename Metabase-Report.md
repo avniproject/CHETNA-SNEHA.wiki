@@ -39,7 +39,7 @@ The report is for looking at the trend of breastfeeding practices followed by mo
 |What should be given to the child soon after birth|Answer of this question from Enrolment/Baseline form|
 |What did you give to the child at birth|Answer of this question from Enrolment/Baseline form|
 |For how long child should be breastfed exclusively|Answer of this question from Enrolment/Baseline form|
-|Till what age child has breastfed exclusively|Answer of this question from Enrolment/Baseline form or Monthly Monitoring whatever is latest|
+|Till what age child has breastfed exclusively|Answer of this question from Enrolment/Baseline form|
 |At what age child should be given complementary food|Answer of this question from Enrolment/Baseline form|
 |When did you start giving complimentary food to the child|Answer of this question from Enrolment/Baseline form or Monthly Monitoring whatever is latest|
 
