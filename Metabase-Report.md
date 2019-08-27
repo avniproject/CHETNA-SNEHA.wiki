@@ -197,25 +197,25 @@ This list has all the pregnant women currently enrolled in the pregnancy program
 
 |Column|Description|
 |:--------|-----|
-|Age||
-|Name of Woman||
-|Area||
-|Last Menstrual Period||
-|Estimated Date of Delivery||
-|Number of times got pregnant||
-|Month in which pregnancy was registered||
-|Number of ANC||
-|Number of IFA tablets||
-|Entitlement of Government Services||
-|Weight 1st||
-|Weight 2nd||
-|Weight 3rd||
-|Weight 4th||
-|Weight 5th||
-|Weight 6th||
-|Weight 7th||
-|Weight 8th||
-|Weight 9th||
+|Age|Age of pregnant woman|
+|Name of Woman|Name of pregnant woman|
+|Area|Intervention Area of pregnant woman|
+|Last Menstrual Period|LMP of PW|
+|Estimated Date of Delivery|EDD of PW|
+|Number of times got pregnant|Gravida of PW from Baseline form|
+|Month in which pregnancy was registered|Answer of this question From Baseline form|
+|Number of ANC|How many ANC checkups she received from latest Monthly monitoring|
+|Number of IFA tablets|From latest Monthly monitoring visit|
+|Entitlement of Government Services|Answer of this question "YES/NO" from baseline or Monthly monitoring (whichever is latest)|
+|Weight 1st|Weight of Woman in 1st month|
+|Weight 2nd|Weight of Woman in 2nd month|
+|Weight 3rd|Weight of Woman in 3rd month|
+|Weight 4th|Weight of Woman in 4th month|
+|Weight 5th|Weight of Woman in 5th month|
+|Weight 6th|Weight of Woman in 6th month|
+|Weight 7th|Weight of Woman in 7th month|
+|Weight 8th|Weight of Woman in 8th month|
+|Weight 9th|Weight of Woman in 9th month|
 
 **Filters:** 
 
@@ -249,4 +249,4 @@ No filters.
 
 **Logic for data:** 
 
-From pregnancy program count how many women have Mamta card with them.
+From pregnancy, program count how many women have Mamta card with them.
