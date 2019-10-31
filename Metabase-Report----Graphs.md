@@ -24,6 +24,8 @@ List of Graph Reports-
 
 #### Logic:
 
+This report shows the nutritional status of all the children in each area i.e. how many `Normal`, `Moderately Underweight` and `Severely underweight` in EWS, Ganesh Nagar etc.
+
 #### X-Axis:
 
 #### Y-Axis:
