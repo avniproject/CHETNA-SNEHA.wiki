@@ -22,64 +22,64 @@ List of Graph Reports-
 
 ## Area wise Nutritional status
 
-#### Logic
+#### Logic:
 
-#### X-Axis
+#### X-Axis:
 
-#### Y-Axis
+#### Y-Axis:
 
 ## Baseline staus VS Selected Month Status
 
-#### Logic
+#### Logic:
 
-#### X-Axis
+#### X-Axis:
 
-#### Y-Axis
+#### Y-Axis:
 
 ## Baseline staus VS Selected Month Status (Percentage)
 
-#### Logic
+#### Logic:
 
-#### X-Axis
+#### X-Axis:
 
-#### Y-Axis
+#### Y-Axis:
 
 ## Mamta card available/missing area wise
 
-#### Logic
+#### Logic:
 
-#### X-Axis
+#### X-Axis:
 
-#### Y-Axis
+#### Y-Axis:
 
 ## Nutritional Status of Boys/Male
 
-#### Logic
+#### Logic:
 
 ## Nutritional Status of Girls/Female
 
-#### Logic
+#### Logic:
 
 ## Weight Status from Baseline to a selected Month
 
-#### Logic
+#### Logic:
 
-#### X-Axis
+#### X-Axis:
 
-#### Y-Axis
+#### Y-Axis:
 
 ## Age Group-wise Nutritional status on a selected date
 
-#### Logic
+#### Logic:
 
-#### X-Axis
+#### X-Axis:
 
-#### Y-Axis
+#### Y-Axis:
 
 ## At a given point of time Nutritional Status Based on Gender
 
-#### Logic
+#### Logic:
 
-#### X-Axis
+#### X-Axis:
 
-#### Y-Axis
+#### Y-Axis:
