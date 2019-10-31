@@ -1,7 +1,7 @@
 ##Graphs- 
 
 List of Graph Reports- 
-1. Area wise Nutritional status
+[Area wise Nutritional Status](https://github.com/OpenCHS/CHETNA-SNEHA/wiki/Metabase-Report----Graphs#area-wise-nutritional-status)
 2. Baseline staus VS Selected Month Status
 3. Baseline staus VS Selected Month Status (Percentage)
 4. Mamta card available/missing area wise
@@ -11,4 +11,4 @@ List of Graph Reports-
 8. Age Group-wise Nutritional status on a selected date
 9. At a given point of time Nutritional Status Based on Gender
 
-#### Area wise Nutritional status
+## Area wise Nutritional status
