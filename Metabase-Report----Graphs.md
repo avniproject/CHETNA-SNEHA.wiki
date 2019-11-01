@@ -22,6 +22,8 @@ List of Graph Reports-
 
 ## Area wise Nutritional status
 
+Title of Report in Metabase: 
+
 #### Logic:
 
 This report shows how many children are under different nutritional status in each area i.e. how many `Normal`, `Moderately Underweight` and `Severely underweight` in EWS, Ganesh Nagar etc.
@@ -36,21 +38,51 @@ Number of Children
 
 ## Baseline staus VS Selected Month Status
 
+Title of Report in Metabase: 
+
 #### Logic: 
+
+The report shows how many children were in various nutritional status during Baseline Vs in the given month.
 
 #### X-Axis:
 
+Nutritional Status (Normal, Moderately Underweight and Severely Underweight)
+
 #### Y-Axis:
+
+Count of children
+
+#### How to Use the Report:
+
+1. Click on the report from the list of the reports "[Bar Graph] Baseline staus VS Selected Month Status"
+2. Select Start date as August 01, 2019(the month Baseline started in OpenCHS).
+3. Select End date, any date for that you want to see the nutritional status comparison. 
 
 ## Baseline staus VS Selected Month Status (Percentage)
 
+Title of Report in Metabase: 
+
 #### Logic:
+
+The report shows how many % of children were in various nutritional status during Baseline Vs in the given month.
 
 #### X-Axis:
 
+Nutritional Status (Normal, Moderately Underweight and Severely Underweight)
+
 #### Y-Axis:
 
+Count of children
+
+#### How to Use the Report:
+
+1. Click on the report from the list of the reports "[Bar Graph] Baseline staus VS Selected Month Status"
+2. Select Start date as August 01, 2019(the month Baseline started in OpenCHS).
+3. Select End date, any date for that you want to see the nutritional status comparison. 
+
 ## Mamta card available/missing area wise
+
+Title of Report in Metabase: 
 
 #### Logic:
 
@@ -66,17 +98,23 @@ Count of Mamta card.
 
 ## Nutritional Status of Boys/Male
 
+Title of Report in Metabase: 
+
 #### Logic: 
 
 This report shows the current distribution of the Nutritional Status of Male children.
 
 ## Nutritional Status of Girls/Female
 
+Title of Report in Metabase: 
+
 #### Logic:
 
 This report shows the current distribution of the Nutritional Status of Female children.
 
 ## Weight Status from Baseline to a selected Month
+
+Title of Report in Metabase: 
 
 #### Logic:
 
@@ -86,11 +124,15 @@ This graph shows, how many children's weight is increasing and how many children
 
 Weight Status (Increase in weight, Stable weight, Decrease in weight)
 
+Title of Report in Metabase: 
+
 #### Y-Axis:
 
 Count of Children
 
 ## Age Group-wise Nutritional status on a selected date
+
+Title of Report in Metabase: 
 
 #### Logic:
 
@@ -106,6 +148,8 @@ Nutritional Status.
 Count of Children
 
 ## At a given point of time Nutritional Status Based on Gender
+
+Title of Report in Metabase: 
 
 #### Logic:
 
