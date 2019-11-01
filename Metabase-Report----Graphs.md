@@ -68,19 +68,27 @@ Count of Mamta card.
 
 #### Logic: 
 
-
+This report shows the current distribution of the Nutritional Status of Male children.
 
 ## Nutritional Status of Girls/Female
 
 #### Logic:
 
+This report shows the current distribution of the Nutritional Status of Female children.
+
 ## Weight Status from Baseline to a selected Month
 
 #### Logic:
 
+This graph shows, how many children's weight is increasing and how many children's weight is decreasing from baseline.
+
 #### X-Axis:
 
+Weight Status (Increase in weight, Stable weight, Decrease in weight)
+
 #### Y-Axis:
+
+Count of Children
 
 ## Age Group-wise Nutritional status on a selected date
 
