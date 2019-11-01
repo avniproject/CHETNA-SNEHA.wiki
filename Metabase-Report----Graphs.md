@@ -26,9 +26,13 @@ List of Graph Reports-
 
 This report shows how many children are under different nutritional status in each area i.e. how many `Normal`, `Moderately Underweight` and `Severely underweight` in EWS, Ganesh Nagar etc.
 
-#### X-Axis: Area (EWS, Ganesh Nagar, Keshvani Nagar, Mahakali Nagar)
+#### X-Axis: 
 
-#### Y-Axis: Number of Children
+Area (EWS, Ganesh Nagar, Keshvani Nagar, Mahakali Nagar)
+
+#### Y-Axis: 
+
+Number of Children
 
 ## Baseline staus VS Selected Month Status
 
@@ -52,9 +56,13 @@ This report shows how many children are under different nutritional status in ea
 
 This graph shows how many Mamta Cards are available Vs how many are missing in each area.
 
-#### X-Axis: Area (EWS, Ganesh Nagar, Keshvani Nagar, Mahakali Nagar)
+#### X-Axis: 
 
-#### Y-Axis: Count of Mamta card.
+Area (EWS, Ganesh Nagar, Keshvani Nagar, Mahakali Nagar)
+
+#### Y-Axis: 
+
+Count of Mamta card.
 
 ## Nutritional Status of Boys/Male
 
