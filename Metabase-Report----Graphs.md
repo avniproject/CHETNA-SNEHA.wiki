@@ -94,14 +94,27 @@ Count of Children
 
 #### Logic:
 
+This graph shows the nutritional status of children in a specific age group. (0 t 1 Year, 1.1 Year to 2 Year and 2.1 to 3 Year).
+If the date range is selected then nutritional status in that date range will be shown and if date range is not selected then the current nutritional status will be shown.
+
 #### X-Axis:
 
+Nutritional Status.
+
 #### Y-Axis:
+
+Count of Children
 
 ## At a given point of time Nutritional Status Based on Gender
 
 #### Logic:
 
+This report shows the nutritional status of Male Vs Female at a given point of time(if the date is selected). It shows the current status if any date is not selected.
+
 #### X-Axis:
 
+Gender
+
 #### Y-Axis:
+
+Count of Children
