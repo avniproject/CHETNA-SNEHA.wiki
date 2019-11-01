@@ -22,7 +22,7 @@ List of Graph Reports-
 
 ## Area wise Nutritional status
 
-Title of Report in Metabase: 
+Title of Report in Metabase: [[Bar Graph] Area wise Nutritional status](https://reporting.openchs.org/question/516)
 
 #### Logic:
 
@@ -38,7 +38,7 @@ Number of Children
 
 ## Baseline staus VS Selected Month Status
 
-Title of Report in Metabase: 
+Title of Report in Metabase: [[Bar Graph] Baseline staus VS Selected Month Status](https://reporting.openchs.org/question/513)
 
 #### Logic: 
 
@@ -60,7 +60,7 @@ Count of children
 
 ## Baseline staus VS Selected Month Status (Percentage)
 
-Title of Report in Metabase: 
+Title of Report in Metabase: [[Bar Graph] Baseline staus VS Selected Month Status (Percentage)](https://reporting.openchs.org/question/514)
 
 #### Logic:
 
@@ -82,7 +82,7 @@ Count of children
 
 ## Mamta card available/missing area wise
 
-Title of Report in Metabase: 
+Title of Report in Metabase: [[Bar Graph] Mamta card available/missing area wise](https://reporting.openchs.org/question/509)
 
 #### Logic:
 
@@ -98,7 +98,7 @@ Count of Mamta card.
 
 ## Nutritional Status of Boys/Male
 
-Title of Report in Metabase: 
+Title of Report in Metabase: [[Graph] Nutritional Status of Boys/Male](https://reporting.openchs.org/question/511)
 
 #### Logic: 
 
@@ -106,7 +106,7 @@ This report shows the current distribution of the Nutritional Status of Male chi
 
 ## Nutritional Status of Girls/Female
 
-Title of Report in Metabase: 
+Title of Report in Metabase: [[Graph] Nutritional Status of Girls/Female](https://reporting.openchs.org/question/510)
 
 #### Logic:
 
@@ -114,7 +114,7 @@ This report shows the current distribution of the Nutritional Status of Female c
 
 ## Weight Status from Baseline to a selected Month
 
-Title of Report in Metabase: 
+Title of Report in Metabase: [[Bar Graph] Weight Status from Baseline to a selected Month](https://reporting.openchs.org/question/515)
 
 #### Logic:
 
@@ -124,15 +124,13 @@ This graph shows, how many children's weight is increasing and how many children
 
 Weight Status (Increase in weight, Stable weight, Decrease in weight)
 
-Title of Report in Metabase: 
-
 #### Y-Axis:
 
 Count of Children
 
 ## Age Group-wise Nutritional status on a selected date
 
-Title of Report in Metabase: 
+Title of Report in Metabase: [[Bar graph]Age Group wise Nutritional status on a selected date](https://reporting.openchs.org/question/517)
 
 #### Logic:
 
@@ -149,7 +147,7 @@ Count of Children
 
 ## At a given point of time Nutritional Status Based on Gender
 
-Title of Report in Metabase: 
+Title of Report in Metabase: [[Line chart] At a given point of time Nutritional Status Based on Gender](https://reporting.openchs.org/question/512)
 
 #### Logic:
 
