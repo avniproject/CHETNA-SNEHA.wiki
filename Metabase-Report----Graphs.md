@@ -58,7 +58,7 @@ Count of children
 2. Select Start date as August 01, 2019(the month Baseline started in OpenCHS).
 3. Select End date, any date for that you want to see the nutritional status comparison. 
 4. Now Go to the button "Visualisation" at the left bottom.
-5. Here, select the x-Axis as the name of the visit and Nutritional Status.
+5. Here, select the x-Axis as the name of the visit and Nutritional Status, select Y-Axis as Count.
 6. Click on DONE.
 
 
