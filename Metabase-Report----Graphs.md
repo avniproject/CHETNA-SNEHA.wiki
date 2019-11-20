@@ -57,6 +57,10 @@ Count of children
 1. Click on the report from the list of the reports "[Bar Graph] Baseline staus VS Selected Month Status"
 2. Select Start date as August 01, 2019(the month Baseline started in OpenCHS).
 3. Select End date, any date for that you want to see the nutritional status comparison. 
+4. Now Go to the button "Visualisation" at the left bottom.
+5. Here, select the x-Axis as the name of the visit and Nutritional Status.
+6. Click on DONE.
+
 
 ## Baseline staus VS Selected Month Status (Percentage)
 
